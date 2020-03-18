@@ -1,0 +1,1 @@
+Android uses products filter in Android.mk to produce multi-products.
